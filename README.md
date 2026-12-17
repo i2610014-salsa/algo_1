@@ -4,10 +4,10 @@ Repository: `algo_1`
 Mata Kuliah: Algoritma dan Pemrograman
 
 **Identitas Mahasiswa**
-- Nama: Salsa Syakira Sunjaya
-- NIM: I.2610014
-- Program Studi: Ilmu Komputer
-- Kelas: Sore
+### Nama: Salsa Syakira Sunjaya
+### NIM: I.2610014
+### Program Studi: Ilmu Komputer
+### Kelas: Sore
 
 Deskripsi: Latihan GitHub dan penerapan operasi matriks menggunakan PHP.
 
