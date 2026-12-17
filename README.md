@@ -28,8 +28,6 @@ Hasil Selisih Penjualan:
 10   10   13   7
 ```
 
-**Screenshot:**  
-Tambahkan screenshot hasil menjalankan program.
 
 ---
 
@@ -47,9 +45,6 @@ Mahasiswa 2: 67
 Mahasiswa 3: 91
 Mahasiswa 4: 72
 ```
-
-**Screenshot:**  
-Tambahkan screenshot hasil menjalankan program.
 
 ---
 
@@ -75,9 +70,6 @@ Mapel 3: 79.6666666667
 Mapel 4: 77.6666666667
 ```
 
-**Screenshot:**  
-Tambahkan screenshot hasil menjalankan program.
-
 ---
 
 **4. Determinan Matriks (`determinan.php`)**
@@ -93,9 +85,6 @@ Positif = 225, Negatif = 225
 Determinan = 0
 Tidak ada jawaban tunggal
 ```
-
-**Screenshot:**  
-Tambahkan screenshot hasil menjalankan program.
 
 ---
 
