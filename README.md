@@ -1,23 +1,19 @@
-# Praktikum Operasi Matriks
+**Praktikum Operasi Matriks**
 
-**Repository:** `algo_1`  
-**Mata Kuliah:** Algoritma dan Pemrograman
-*Pacar Jaemin* 💗
-## Identitas Mahasiswa
+Repository: `algo_1`  
+Mata Kuliah: Algoritma dan Pemrograman
 
-- **Nama:** Salsa Syakira Sunjaya
-- **NIM:** I.2610014
-- **Program Studi:** Ilmu Komputer
-- **Kelas:** Sore
+**Identitas Mahasiswa**
+- Nama: Salsa Syakira Sunjaya
+- NIM: I.2610014
+- Program Studi: Ilmu Komputer
+- Kelas: Sore
 
-
-**Deskripsi:**  
-Latihan GitHub dan penerapan operasi matriks menggunakan bahasa pemrograman PHP.
-
+Deskripsi: Latihan GitHub dan penerapan operasi matriks menggunakan PHP.
 
 ---
 
-## 1. Penjumlahan Matriks (`jumlah.php`)
+**1. Penjumlahan Matriks (`jumlah.php`)**
 
 **Deskripsi:**
 
@@ -32,13 +28,12 @@ Hasil Selisih Penjualan:
 10   10   13   7
 ```
 
-**Screenshot:**
-
+**Screenshot:**  
 Tambahkan screenshot hasil menjalankan program.
 
 ---
 
-## 2. Perkalian Matriks (`kali.php`)
+**2. Perkalian Matriks (`kali.php`)**
 
 **Deskripsi:**
 
@@ -53,13 +48,12 @@ Mahasiswa 3: 91
 Mahasiswa 4: 72
 ```
 
-**Screenshot:**
-
+**Screenshot:**  
 Tambahkan screenshot hasil menjalankan program.
 
 ---
 
-## 3. Transpose Matriks (`transpose.php`)
+**3. Transpose Matriks (`transpose.php`)**
 
 **Deskripsi:**
 
@@ -81,17 +75,16 @@ Mapel 3: 79.6666666667
 Mapel 4: 77.6666666667
 ```
 
-**Screenshot:**
-
+**Screenshot:**  
 Tambahkan screenshot hasil menjalankan program.
 
 ---
 
-## 4. Determinan Matriks (`determinan.php`)
+**4. Determinan Matriks (`determinan.php`)**
 
 **Deskripsi:**
 
-Program ini digunakan untuk menghitung nilai determinan matriks persegi berukuran 3 × 3 menggunakan Metode Sarrus. Hasil determinan digunakan untuk mengetahui apakah matriks memiliki invers dan apakah sistem persamaan linear dapat memiliki solusi tunggal.
+Program ini digunakan untuk menghitung nilai determinan matriks persegi berukuran 3 × 3 menggunakan Metode Sarrus.
 
 **Hasil program:**
 
@@ -101,17 +94,14 @@ Determinan = 0
 Tidak ada jawaban tunggal
 ```
 
-**Screenshot:**
-
+**Screenshot:**  
 Tambahkan screenshot hasil menjalankan program.
 
 ---
 
-## Cara Menjalankan Program
+**Cara Menjalankan Program**
 
-Pastikan PHP sudah terinstal pada komputer.
-
-Buka terminal atau PowerShell pada folder yang berisi file program PHP, kemudian jalankan setiap program menggunakan perintah berikut:
+Pastikan PHP sudah terinstal pada komputer. Buka terminal atau PowerShell pada folder program, kemudian jalankan:
 
 ```bash
 php jumlah.php
@@ -122,10 +112,8 @@ php determinan.php
 
 ---
 
-## Kesimpulan
+**Kesimpulan**
 
 Melalui praktikum ini, saya mempelajari penerapan operasi matriks menggunakan bahasa pemrograman PHP, meliputi penjumlahan, perkalian, transpose, dan determinan.
 
 Praktikum ini juga membantu memahami penggunaan array multidimensi, indeks baris dan kolom, perulangan bersarang (`for`), perulangan `foreach`, serta operasi aritmatika dalam pengolahan data matriks.
-
-Dengan praktikum ini, saya dapat memahami bagaimana konsep operasi matriks diterapkan ke dalam program menggunakan bahasa pemrograman PHP.
